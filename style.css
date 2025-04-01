@@ -1,0 +1,39 @@
+body {
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    border: 1px solid green;
+    font-size: 1.625rem;
+    font-family: 'Inter', sans-serif; 
+    text-transform: uppercase;   
+    font-weight: 600;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000;
+}
+
+nav a:hover {
+    color: #B26E63;
+}
+
+nav ul {
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+    gap: 1.875rem;
+    
+    padding: 4rem;
+}
+
+.logo {
+    margin-right: auto;
+
+    color:#B26E63;
+    text-transform: none;
+}
