@@ -2,6 +2,9 @@ body {
     font-size: 16px;
     margin: 0;
     padding: 0;
+
+    top: 0; 
+    bottom: 0;
 }
 
 /* NAVIGATION */
@@ -75,3 +78,47 @@ nav ul {
 }
 
 /* ----- BANNER  ----- */
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    position:absolute;
+    bottom:0;
+    width: 100%;
+}
+
+footer hr {
+    width: 40%; 
+    align-self: center;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 1.25rem;
+}
+
+.contact p {
+    font-family: "Inter", sans-serif;
+    color: #5C5C5C;
+    font-size: 1.125rem;
+    letter-spacing: 0.2rem;
+}
+
+.coffee {
+    font-weight: 500;
+
+    margin: 0;
+}
+
+.email {
+    margin-top: 0.625rem;
+}
