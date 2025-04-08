@@ -7,44 +7,6 @@ body {
     bottom: 0;
 }
 
-/* NAVIGATION */
-
-nav {
-    font-size: 1.625rem;
-    font-family: 'Inter', sans-serif; 
-    text-transform: uppercase;   
-    font-weight: 600;
-}
-
-nav a {
-    text-decoration: none;
-    color: #000;
-}
-
-nav a:hover {
-    color: #B26E63;
-}
-
-nav ul {
-    list-style: none;
-
-    display: flex;
-    align-items: center;
-    gap: 1.875rem;
-    
-    padding: 4rem;
-}
-
-.logo {
-    margin-right: auto;
-
-    color:#B26E63;
-    text-transform: none;
-}
-    
-
-/* ----- NAVIGATION  ----- */
-
 /* BANNER */
 
 .banner {
@@ -126,48 +88,3 @@ nav ul {
 
 /* ----- PROJECTS  ----- */
 
-/* FOOTER */
-
-footer {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    /* position:absolute;
-    bottom:0;
-    width: 100%; */
-}
-
-footer hr {
-    width: 40%; 
-    align-self: center;
-}
-
-.contact {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    padding: 1.25rem;
-}
-
-.contact p {
-    font-family: "Inter", sans-serif;
-    color: #5C5C5C;
-    font-size: 1.125rem;
-    letter-spacing: 0.2rem;
-}
-
-.coffee {
-    font-weight: 500;
-
-    margin: 0;
-}
-
-.email {
-    margin-top: 0.625rem;
-}
-
-/* ----- FOOTER  ----- */
