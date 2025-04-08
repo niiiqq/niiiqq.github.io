@@ -31,13 +31,11 @@ nav ul {
     color: #B26E63;
 }
 
-#logo {
+.logo {
+    margin-right: auto;
+
     color:#B26E63;
     text-transform: none;
-}
-
-.left {
-    margin-right: auto;
 }
 
 /* ----- NAVIGATION  ----- */
