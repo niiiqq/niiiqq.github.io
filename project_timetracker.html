@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title> CLB - About me</title>
+        <title> Time Tracker Project</title>
     
         <!-- Style ref -->
         <link rel="stylesheet" href="styles/universal.css">
         <link rel="stylesheet" href="styles/nav.css">
-        
+        <link rel="stylesheet" href="styles/project.css">
         <link rel="stylesheet" href="styles/footer.css">
     
         <!-- Fonts -->
@@ -17,16 +17,232 @@
       </head>
       <body>
         <!-- NAVIGATION -->
-        <header>
+        <header id="top">
           <nav class="navigation">
             <ul>
-              <li class="left"><a href="index.html" id="logo">Chanique Liljeroth Bäck</a></li>
+              <li class="logo"><a href="index.html">Chanique Liljeroth Bäck</a></li>
               <li><a href="#work" class="active">Work</a></li>
               <li><a href="about.html">About</a></li>
               <li><a href="#resume">Resume</a></li>
             </ul>
           </nav>
         </header>
+        <!-- --- -->
+
+        <!-- PROJECT HEADER -->
+        <section class="project-header">
+            <div class="project-intro">
+                <div class="project-heading">
+                    <p class="section-label">Swedish Match – Case Study</p>
+                    <h1>Time Tracker</h1>
+                </div>
+                <img src="resouces/graphics/project-tt/prototype-laptop.svg" alt="Prototype of the Time Tracker project on a laptop">
+            </div>
+        </section>
+        <!-- --- -->
+
+        <section class="project-overview">
+            <div class="overview-content">
+                <span class="section-label">Overview</span>
+                <h2>An in-house time reporting tool to track time on different projects within the organisation</h2>
+                <p>Swedish Match develops, manufactures, and sells quality products with market leading brands in the product segments Smokefree, Cigars, and Lights. </p>
+                <div class="project-details">
+                    <div class="project-detail">
+                      <h3>Role</h3>
+                      <p>UX Researcher<br>UI Designer</p>
+                    </div>
+                    <div class="project-detail">
+                      <h3>Duration</h3>
+                      <p>8 weeks</p>
+                    </div>
+                    <div class="project-detail">
+                      <h3>Team</h3>
+                      <p>Designer<br>Developer<br>Stakeholder</p>
+                    </div>
+                  </div>
+            </div>
+        </section>
+        <!-- --- -->
+
+        <!-- PROBLEM STATEMENT -->
+        <section class="problem-statement">
+            <span class="section-label">The challenge</span>
+            <h2>Redesign of the time reporting tool Time Tracker</h2>
+            <p>Time tracker is used for logging time for different projects and is used daily by approximately
+                 80 employees at Swedish Match. The system is an inhouse tool developed in the late 90’s - which 
+                 is noticeable by the look of the design - and no longer holds relevant information or structure 
+                 of the way to report time. The overall experience of the tool makes the users reluctant to report 
+                 their time.        
+            </p>
+            <img class="problem-image" src="resouces/graphics/project-tt/problem-picture.svg">
+        </section>
+        <!-- --- -->
+
+        <!-- RESEARCH -->
+        <section class="user-research">
+            <section class="user-interviews">
+              <span class="section-label">Research</span>
+              <h2>“No one knows where the shoe pinches like the wearer”</h2>
+              <p>
+                To gain insights into the current experience of the time reporting tool, I conducted 1-on-1 interviews 
+                with 9 users from different departments within the company who frequently use Time Tracker.
+              </p>
+              <p>Here’s what I found:</p>
+              <ul class="insight-list">
+                <li>Users find it boring and non-value-creating to report their time, which makes them reluctant to do so.</li>
+                <li>The workflow is repetitive, requiring users to fill out the same information multiple times.</li>
+                <li>The tool has poor performance and reloads after each step in the workflow, causing frustration.</li>
+              </ul>
+            </section>
+          
+            <section class="affinity-themes">
+              <h2>Some affinity diagramming later</h2>
+              <p>I ended up with the following themes:</p>
+          
+              <p class="theme-label">Complicated:</p>
+              <ul class="theme-list">
+                <li>When creating an entry for a time code, users must fill in repetitive information, search through drop-down lists, and wait for reloads.</li>
+                <li>Error messages are unclear and unhelpful when mistakes are made.</li>
+              </ul>
+          
+              <p class="theme-label">Neglect:</p>
+              <ul class="theme-list">
+                <li>Users find time reporting tedious and non-value-creating.</li>
+                <li>They are reluctant to do it.</li>
+                <li>It’s often postponed or forgotten entirely.</li>
+              </ul>
+          
+              <p class="theme-label">Overview:</p>
+              <ul class="theme-list">
+                <li>Users want a more detailed overview of how much time is spent on each project per day.</li>
+                <li>They’d like the ability to add unique comments to individual time entries.</li>
+              </ul>
+            </section>
+        </section>          
+        <!-- --- -->
+
+        <!-- DESIGN SECTION -->
+         <section class="design-ideas">
+            <span class="section-label">Design</span>
+            <h2>Some ideas that came to mind</h2>
+            <p>I played around with some ideas of how the solution could look like with sketching and then I 
+                created low fidelity frames to show the stakeholder. 
+            </p>
+            <div class="design-sketches">
+                <img src="resouces/graphics/project-tt/Sketch 1.svg" alt="Sketch 1">
+                <img src="resouces/graphics/project-tt/Sketch 2.svg" alt="Sketch 2">
+                <img src="resouces/graphics/project-tt/Sketch 3.svg" alt="Sketch 3">
+                <img src="resouces/graphics/project-tt/Sketch 4.svg" alt="Sketch 4">
+                <img src="resouces/graphics/project-tt/Sketch 5.svg" alt="Sketch 5">
+                <img src="resouces/graphics/project-tt/Sketch 6.svg" alt="Sketch 6">
+            </div>
+            <h2>Sharing the design with users</h2>
+            <p>
+                After some feedback from the stakeholder about the design and some of the functions, I refined 
+                my wireframes for them to be tested by users.
+            </p>
+            <p>
+                I chose to make an unmoderated test with the tool Lookback, because I didn’t feel like I had 
+                the time to do the usability tests moderated and was behind schedule. 
+            </p>
+            <p>
+                With a round of usability testing where the users got to carry out three scenarios where the 
+                participants completed every task without any errors and stated an average of 6 in SEQ for 
+                each task performed. 
+            </p>
+         </section>
+        <!-- --- -->
+
+        <!-- SOLUTION SECTION -->
+         <section class="proposed-solution">
+            <span class="section-label">Solution</span>
+            <h2>Wireframes and design decisions</h2>
+            <p>
+                The header of Time Tracker with the Swedish Match logo and the primary colour is for the user 
+                to feel familiar that it is a Swedish Match system. It is quite narrow so that it doesn't derive 
+                too much attention from the key features of the system.
+            </p>
+            <p>
+                Since the key feature of the system is to report time on projects, the current date, an overview 
+                of the time entries of that day and a CTA button to add a new time entry is arranged in the users 
+                eye level so that the user easily can get an overview of the entries of the day and add more entries 
+                if needed.
+            </p>
+            <p>
+                As discovered in the user research, the users would like to see a more detailed overview of how much time 
+                has been spent on each project each day. To meet this need, a summary of the reported hours for the current 
+                day, week, and month, are displayed. A diagram of the summarised hours on each project for the current month 
+                is also displayed for the user to get a quick overview.
+            </p>
+            <img src="resouces/graphics/project-tt/solution1.svg" alt="Solution Overview">
+            <p>The flow for adding a new time entry has been scaled down and all repetitive information has been removed to 
+                reduce frustration for the user.
+            </p>
+            <img src="resouces/graphics/project-tt/solution2.svg" alt="Time Entry Flow">
+            <p>
+                A frequently used feature, discovered in the user interviews, was the ability to report time for a certain 
+                project on multiple days. A frustration that occurred with that function was that when a comment was added 
+                on one of the days, the comment was added to all the days.
+            </p>
+            <p>
+                In the new design, the user is still able to report time on multiple days for the same project but is also 
+                able to write unique comments on each day.
+            </p>
+            <img src="resouces/graphics/project-tt/solution3.svg" alt="Multiple Days Time Entry">
+            <h2>Developer Handoff</h2>
+            <p>
+                I didn’t get the chance to involve the developer for this tool throughout the design process since there were 
+                other projects with higher priority. I presented the solution to the developer and then made a design hand-off 
+                to follow for implementation of the solution. 
+            </p>
+         </section>
+        <!-- --- -->
+
+        <!-- RETROSPECTIVE -->
+         <section class="project-retrospective">         
+            <span class="section-label">Retrospective</span>
+            <h2>What I learned</h2>
+            <p>
+                First of all, I would like to thank Swedish Match IT-Group and Robin for the opportunity to redesign their time 
+                reporting tool. As my first real-world project I am happy how it turned out and I learned a lot. 
+            </p>
+            <ul>
+                <li><b>Plan, plan, plan</b> - after all, preparatory work makes better results. I had a time plan of how I wanted to 
+                    structure my work, but it wasn’t as detailed as I would like it to be and I felt a bit unorganised at times.
+                </li>
+                <li>
+                    <b>Pixel perfect is not necessary for testing.</b> Before I would perform usability tests, I spent too much time 
+                    on the prototype that I was to test to make a realistic product rather than give the idea of how the tool would 
+                    work. Next time I won’t be spending that much time on pixels. 
+                </li>
+            </ul>
+         </section>
+        <!-- --- -->
+
+        <!-- BACK TO THE TOP -->
+         <section class="back-to-the-top">
+            <a href="#top" class="to-the-top-button">back to the top ↑</a>
+         </section>
+        <!-- --- -->
+
+        <!-- MORE PROJECTs -->
+        <section class="more-projects">
+            <h2>See More of My Work</h2>
+            <div class="project">
+                <article class="project-item">
+                    <a class="project-item" href="xx">
+                        <img src="resouces/graphics/kaizen-phone.png" alt="Kaizen IT-solution project">
+                        <div class="project-item-description">
+                            <h4>Enhance and Increase the Kaizen Culture with a Common IT-Solution</h4>
+                            <span class="section-label">UX Design, UI Design, Development</span>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <!-- --- -->
+
+        <!-- XX -->
         <!-- --- -->
 
         <!-- FOOTER -->
