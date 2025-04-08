@@ -26,12 +26,18 @@ nav ul {
     padding: 4rem;
 }
 
-.logo {
-    margin-right: auto;
+.active {
+    text-decoration: underline;
+    color: #B26E63;
+}
 
+#logo {
     color:#B26E63;
     text-transform: none;
 }
-    
+
+.left {
+    margin-right: auto;
+}
 
 /* ----- NAVIGATION  ----- */
