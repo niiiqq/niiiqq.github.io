@@ -1,13 +1,14 @@
 /* NAVIGATION */
-
 nav {
     font-size: 1.625rem;
     font-family: 'Inter', sans-serif; 
     text-transform: uppercase;   
     font-weight: 600;
+    line-height: 1.5;
 }
 
 nav a {
+    font-size: 1.625rem;
     text-decoration: none;
     color: #000;
 }
@@ -24,6 +25,7 @@ nav ul {
     gap: 1.875rem;
     
     padding: 4rem;
+    margin: 0;
 }
 
 .active {

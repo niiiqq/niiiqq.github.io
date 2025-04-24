@@ -1,8 +1,14 @@
 /* UNIVERSAL */
 
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
 header {
     background-color: #C2D9E1;
-    border: 1px solid #C2D9E1;
 }
 
 
@@ -24,14 +30,7 @@ h2 {
     margin: 0;
 }
 
-p {
-    font-size: 1.5rem;
-}
 
-ul li {
-    font-size: 1.375rem;
-    padding: 0.625rem;
-}
 /* ------------- */
 
 /* PROJECT HEADER */
@@ -58,6 +57,7 @@ ul li {
     margin-top: 0;
 }
 
+
 /* ------------- */
 
 /* OVERVIEW */
@@ -68,6 +68,10 @@ ul li {
     justify-content: center;
 
     padding: 4rem;
+}
+
+.project-overview p {
+    font-size: 1.5rem;
 }
 
 .project-details{
@@ -82,6 +86,15 @@ ul li {
     margin: 0;
 }
 
+.project-detail p{
+    font-size: 1.5rem;
+}
+
+.project-detail ul li {
+    font-size: 1.375rem;
+    padding: 0.625rem;
+}
+
 /* ------------- */
 
 /* PROBLEM STATEMENT */
@@ -94,6 +107,10 @@ ul li {
     flex-direction: column;
 }
 
+.problem-statement p {
+    font-size: 1.5rem;
+}
+
 .problem-image {
     align-self: center;
 }
@@ -103,6 +120,15 @@ ul li {
 /* RESEARCH */
 .user-research {
     padding: 4rem;
+}
+
+.user-research p {
+    font-size: 1.5rem;
+}
+
+.user-research ul li {
+    font-size: 1.375rem;
+    padding: 0.625rem;
 }
 
 .thematic-analysis-image {
@@ -120,6 +146,11 @@ ul li {
     padding: 4rem;
 }
 
+.discovery-phase p{
+    font-size: 1.5rem;
+}
+
+
 .image-row {
     display: flex;
     justify-content: center;
@@ -133,6 +164,10 @@ ul li {
 /* DESIGN SECTION*/
 .design-ideas {
     padding: 4rem;
+}
+
+.design-ideas p {
+    font-size: 1.5rem;
 }
 
 .wireframe-row{
@@ -159,6 +194,10 @@ ul li {
     padding: 4rem;
 }
 
+.usability-testing p {
+    font-size: 1.5rem;
+}
+
 .usability-testing img {
     display: block;
     margin: auto; 
@@ -170,6 +209,10 @@ ul li {
 .final-solution {
     padding: 4rem;
 }
+
+.final-solution p {
+    font-size: 1.5rem;
+}
 /* ------------- */
 
 /* Retrospective */
@@ -177,6 +220,16 @@ ul li {
     padding: 4rem;
     background-color: #f8f9fa;
 }
+
+.project-retrospective p {
+    font-size: 1.5rem;
+}
+
+.project-retrospective ul li {
+    font-size: 1.375rem;
+    padding: 0.625rem;
+}
+
 
 /* ------------- */
 

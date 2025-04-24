@@ -1,8 +1,14 @@
 /* UNIVERSAL */
 
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
 header {
     background-color: #EECDA9;
-    border: 1px solid #EECDA9;
 }
 
 
@@ -24,14 +30,6 @@ h2 {
     margin: 0;
 }
 
-p {
-    font-size: 1.5rem;
-}
-
-ul li {
-    font-size: 1.375rem;
-    padding: 0.625rem;
-}
 /* ------------- */
 
 /* PROJECT HEADER */
@@ -71,6 +69,10 @@ ul li {
     padding: 4rem;
 }
 
+.project-overview p {
+    font-size: 1.5rem;
+}
+
 .project-details{
     list-style-type: none;
     display: flex;
@@ -99,18 +101,37 @@ ul li {
     align-self: center;
 }
 
+.problem-statement p {
+    font-size: 1.5rem;
+}
+
+
 /* ------------- */
 
 /* RESEARCH */
 .user-research {
     padding: 4rem;
 }
+
+.user-research p {
+    font-size: 1.5rem;
+}
+
+.user-research ul li {
+    font-size: 1.375rem;
+    padding: 0.625rem;
+}
+
 /* ------------- */
 
 /* DESIGN SECTION*/
 .design-ideas {
     background-color: #f8f9fa;
     padding: 4rem;
+}
+
+.design-ideas p {
+    font-size: 1.5rem;
 }
 
 .design-sketches {
@@ -128,6 +149,10 @@ ul li {
     padding: 4rem;
 }
 
+.proposed-solution p {
+    font-size: 1.5rem;
+}
+
 .proposed-solution img {
     display: block;
     margin: auto;
@@ -141,6 +166,16 @@ ul li {
     padding: 4rem;
     background-color: #f8f9fa;
 }
+
+.project-retrospective p {
+    font-size: 1.5rem;
+}
+
+.project-retrospective ul li {
+    font-size: 1.375rem;
+    padding: 0.625rem;
+}
+
 
 /* ------------- */
 
