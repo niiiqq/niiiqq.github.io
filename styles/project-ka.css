@@ -1,8 +1,8 @@
 /* UNIVERSAL */
 
 header {
-    background-color: #EECDA9;
-    border: 1px solid #EECDA9;
+    background-color: #C2D9E1;
+    border: 1px solid #C2D9E1;
 }
 
 
@@ -36,9 +36,7 @@ ul li {
 
 /* PROJECT HEADER */
 .project-header {
-    background-color: #EECDA9;
-
-    /* padding: 0 4rem 4rem 4rem; */
+    background-color: #C2D9E1;
 }
 
 .project-intro {
@@ -49,7 +47,8 @@ ul li {
 }
 
 .project-intro img {
-    margin-left: 20rem;
+    margin-left: 22rem;
+    margin-bottom: -4rem;
 }
 
 .project-heading h1 {
@@ -105,35 +104,72 @@ ul li {
 .user-research {
     padding: 4rem;
 }
+
+.thematic-analysis-image {
+    display: block;
+
+    margin: auto;
+    padding-top: 2rem;
+}
+
 /* ------------- */
 
-/* DESIGN SECTION*/
-.design-ideas {
+/* MARKET EXPLORATION SECTION */
+.discovery-phase {
     background-color: #f8f9fa;
     padding: 4rem;
 }
 
-.design-sketches {
+.image-row {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 1.5rem;
-
-    padding: 1.5rem 0;
+    justify-content: center;
+    gap: 2rem; 
+    margin-top: 4rem;
 }
+
 /* ------------- */
 
-/* SOLUTION SECTION */
-.proposed-solution {
+
+/* DESIGN SECTION*/
+.design-ideas {
     padding: 4rem;
 }
 
-.proposed-solution img {
-    display: block;
-    margin: auto;
-    padding: 0.625rem;
+.wireframe-row{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: 10rem; 
+    
+    padding: 0 4rem 0 4rem; 
 }
 
+.wireframe-text{
+    align-self: center;
+
+    width: 50%;
+}
+
+
+/* ------------- */
+
+/* TESTING */
+.usability-testing {
+    background-color: #f8f9fa;
+    padding: 4rem;
+}
+
+.usability-testing img {
+    display: block;
+    margin: auto; 
+}
+
+/* ------------- */
+
+/* SOLUTION SECTION */
+.final-solution {
+    padding: 4rem;
+}
 /* ------------- */
 
 /* Retrospective */
@@ -146,7 +182,7 @@ ul li {
 
 /* BACK TO THE TOP */
 .back-to-the-top {
-    background-color: #EECDA9;
+    background-color: #C2D9E1;
     padding: 2rem 4rem;
 }
 
