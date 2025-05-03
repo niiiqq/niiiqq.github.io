@@ -1,3 +1,45 @@
+/* MAIN */
+main {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem; 
+
+    padding: 4rem;
+  }
+
+  main ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  main a {
+    text-decoration: none;
+    color: #000;
+  }
+
+  main h3 {
+    margin-bottom: 0.3125rem;
+  }
+  
+  .left_column, .right_column {
+    flex: 1;
+  }
+
+  .subtitle {
+    text-transform: uppercase;
+    color: #C3C3C3;
+    font-weight: bold;
+    
+    margin: 0;
+  }
+
+  .category {
+    color: #B26E63;
+  }
+  
+/* ------------- */
+
 /* BACK TO THE TOP */
 .back-to-the-top {
     background-color: rgba(178, 110, 99, .4);
